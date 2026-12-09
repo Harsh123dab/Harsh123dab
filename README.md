@@ -58,6 +58,6 @@ A zero_Alloc team project. [Explore the repository ↗](https://github.com/JACKA
 
 ## GitHub activity
 
-[![GitHub contributions over the last 31 days](https://github-readme-activity-graph.vercel.app/graph?username=Harsh123dab&custom_title=Last%2031%20days&bg_color=15132A&color=E0D7FF&line=AD8AFF&point=67E8F9&area=true&area_color=6D28D9&hide_border=true)](https://github.com/Harsh123dab#js-contribution-activity)
+[![Animated snapshot of 105 public GitHub contributions through December 9, 2026](assets/contribution-run.svg)](https://github.com/Harsh123dab#js-contribution-activity)
 
-[View full contribution history ↗](https://github.com/Harsh123dab#js-contribution-activity)
+[View live contribution history ↗](https://github.com/Harsh123dab#js-contribution-activity)

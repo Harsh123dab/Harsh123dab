@@ -31,14 +31,17 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d.json
-      - name: Verify against signed-out GitHub
+      - name: Verify calendar and generate public activity graphics
         env:
           PROFILE_OWNER: ${{ github.repository_owner }}
-        run: python3 .github/scripts/verify-public-calendar.py "$PROFILE_OWNER" profile-3d-contrib/profile-violet.svg
+        run: python3 .github/scripts/verify-public-calendar.py "$PROFILE_OWNER" profile-3d-contrib/profile-slate.svg
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: profile-calendar
-          path: profile-3d-contrib/profile-violet.svg
+          path: |
+            profile-3d-contrib/profile-slate.svg
+            profile-3d-contrib/contribution-snake.svg
+            profile-3d-contrib/contribution-stats.svg
           if-no-files-found: error
           retention-days: 1
 
@@ -56,14 +59,16 @@ jobs:
         with:
           name: profile-calendar
           path: ${{ runner.temp }}/profile-calendar
-      - name: Commit updated calendar
+      - name: Commit updated profile graphics
         run: |
-          install -D -m 644 "$RUNNER_TEMP/profile-calendar/profile-violet.svg" profile-3d-contrib/profile-violet.svg
-          git add -- profile-3d-contrib/profile-violet.svg
+          for filename in profile-slate.svg contribution-snake.svg contribution-stats.svg; do
+            install -D -m 644 "$RUNNER_TEMP/profile-calendar/$filename" "profile-3d-contrib/$filename"
+            git add -- "profile-3d-contrib/$filename"
+          done
           if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh 3D contribution calendar'
+          git commit -m 'Refresh profile activity graphics'
           git push origin HEAD:main

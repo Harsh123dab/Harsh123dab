@@ -1,17 +1,17 @@
 {
   "type": "normal",
-  "fileName": "profile-violet.svg",
-  "backgroundColor": "#151128",
-  "foregroundColor": "#eadfff",
-  "strongColor": "#ffffff",
-  "weakColor": "#c3b0df",
-  "radarColor": "#62deef",
-  "growingAnimation": true,
+  "fileName": "profile-slate.svg",
+  "backgroundColor": "#131d23",
+  "foregroundColor": "#d5e2df",
+  "strongColor": "#f3f8f6",
+  "weakColor": "#9bb0ae",
+  "radarColor": "#80b6a3",
+  "growingAnimation": false,
   "contribColors": [
-    "#30274d",
-    "#6749a3",
-    "#936ae1",
-    "#c1a1ff",
-    "#82ecff"
+    "#243239",
+    "#304e4b",
+    "#467268",
+    "#639885",
+    "#8bb9a6"
   ]
 }

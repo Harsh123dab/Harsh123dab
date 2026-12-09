@@ -146,9 +146,18 @@ A **zero_Alloc** team project with ShaderLab code in the public repository.
 
 [View live contribution history ↗](https://github.com/Harsh123dab#js-contribution-activity) · [Browse repositories ↗](https://github.com/Harsh123dab?tab=repositories)
 
-### 🏃 Contribution Run
+### 3D Contribution Calendar
+
+[![3D calendar of my public GitHub contributions, with activity and language breakdowns](profile-3d-contrib/profile-violet.svg)](https://github.com/Harsh123dab#js-contribution-activity)
+
+Generated daily with [GitHub Profile 3D Contrib](https://github.com/yoshi389111/github-profile-3d-contrib).
+
+<details>
+<summary><strong>🏃 Parkour contribution replay</strong></summary>
 
 [![Animated contribution run showing 105 public contributions across 19 active days through December 9, 2026](assets/contribution-run.svg)](https://github.com/Harsh123dab#js-contribution-activity)
+
+</details>
 
 ---
 

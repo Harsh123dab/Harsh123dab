@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 306" width="960" height="306" role="img" aria-labelledby="title desc">
+  <title id="title">Harsh Kumar</title>
+  <desc id="desc">Game development and 3D art, with an animated wireframe terrain in violet and cyan.</desc>
+  <style>
+    .typing { animation: reveal 7s steps(28,end) infinite; }
+    .cursor { animation: move 7s steps(28,end) infinite, blink 1s step-end infinite; }
+    .scan { animation: sweep 7s ease-in-out infinite; }
+    @keyframes reveal { 0% { width: 0; } 33%, 100% { width: 344px; } }
+    @keyframes move { 0% { transform: translateX(0); } 33%, 100% { transform: translateX(344px); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes sweep {
+      0%, 100% { transform: translateX(0); opacity: 0; }
+      25%, 78% { opacity: 1; }
+      90% { transform: translateX(380px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .typing { animation: none; }
+      .cursor, .scan { display: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface" x1="0%" y1="10%" x2="100%" y2="90%">
+      <stop stop-color="#1f1741"/><stop offset=".52" stop-color="#15132b"/><stop offset="1" stop-color="#0c2434"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#8b5cf6"/><stop offset=".55" stop-color="#c4b5fd"/><stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#e0ceff"/><stop offset=".5" stop-color="#9273e4"/><stop offset="1" stop-color="#56dbf2"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#9665ff" stop-opacity=".29"/><stop offset="1" stop-color="#9665ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M0 25V0H25" stroke="#d5caff" stroke-opacity=".12" fill="none"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="304" rx="21"/></clipPath>
+    <clipPath id="scene"><rect x="526" y="33" width="390" height="222" rx="13"/></clipPath>
+    <clipPath id="caption"><rect class="typing" x="51" y="168" width="344" height="36"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="306" fill="url(#surface)"/>
+    <ellipse cx="711" cy="141" rx="330" ry="190" fill="url(#glow)"/>
+    <path d="M-15 251C173 190 312 288 533 257S786 221 975 267V306H-15Z" fill="url(#accent)" opacity=".13"/>
+    <path d="M-15 251C173 190 312 288 533 257S786 221 975 267" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".64"/>
+    <path d="M-15 284C113 245 240 302 401 280S692 242 975 286V306H-15Z" fill="url(#accent)" opacity=".22"/>
+    <path d="M-15 284C113 245 240 302 401 280S692 242 975 286" fill="none" stroke="url(#accent)" opacity=".5"/>
+    <rect x="526" y="33" width="390" height="222" rx="13" fill="#101127" stroke="#54457e"/>
+    <g clip-path="url(#scene)">
+      <rect x="526" y="33" width="390" height="222" fill="url(#grid)"/>
+      <ellipse cx="730" cy="146" rx="178" ry="119" fill="url(#glow)"/>
+      <path d="M534 199H907M569 219H880M607 242H845M557 242L625 199M633 242L671 199M711 242L719 199M791 242L765 199M872 242L812 199" stroke="#7663b8" stroke-opacity=".5" fill="none"/>
+      <path d="M546 196L604 137L643 151L719 60L766 125L794 108L897 194L841 215L731 238L616 218Z" fill="#1a2144"/>
+      <g fill="none" stroke="url(#hills)" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M546 196L604 137L643 151L719 60L766 125L794 108L897 194L841 215L731 238L616 218Z"/>
+        <path d="M546 196L630 191L604 137M630 191L643 151L715 164L719 60M630 191L715 164L731 238M616 218L630 191L731 238M715 164L766 125L805 170L794 108M715 164L805 170L731 238M805 170L841 215L731 238M805 170L897 194"/>
+      </g>
+      <g fill="#d3f6ff">
+        <circle cx="719" cy="60" r="3"/><circle cx="604" cy="137" r="2.6"/><circle cx="715" cy="164" r="2.8"/>
+        <circle cx="805" cy="170" r="2.8"/><circle cx="794" cy="108" r="2.6"/><circle cx="731" cy="238" r="2.5"/>
+      </g>
+      <g class="scan" opacity="0">
+        <path d="M506 33H558V255H506Z" fill="#8fe8ff" opacity=".14"/>
+        <path d="M558 33V255" stroke="#a8f1ff" stroke-opacity=".72"/>
+      </g>
+      <path d="M541 62V47H556M887 47H901V62M541 225V240H556M887 240H901V225" fill="none" stroke="#c6b7f7" stroke-opacity=".7"/>
+    </g>
+    <rect x="51" y="73" width="47" height="4" rx="2" fill="url(#accent)"/>
+    <text x="47" y="151" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="750" letter-spacing="-2.8" fill="#fffaff">Harsh Kumar</text>
+    <text x="51" y="193" font-family="monospace" font-size="21" textLength="344" lengthAdjust="spacingAndGlyphs" fill="#ddd1ff" clip-path="url(#caption)">Game development + 3D art</text>
+    <rect class="cursor" x="52" y="174" width="2.5" height="23" rx="1.2" fill="#84edfb"/>
+  </g>
+  <rect x="1" y="1" width="958" height="304" rx="21" fill="none" stroke="#6a5396"/>
+</svg>

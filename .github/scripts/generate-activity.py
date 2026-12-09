@@ -1,20 +1,18 @@
-"""Verify the 3D calendar and render profile graphics from signed-out GitHub data."""
+"""Render a contribution snake and stats from signed-out GitHub data."""
 
 import math
 import re
 import sys
 import urllib.request
-import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 
 
-SURFACE = "#131d23"
-BORDER = "#2b3c43"
-TEXT = "#eaf2ef"
-MUTED = "#a4b7b5"
-LEVELS = ("#243339", "#30514e", "#44756a", "#609986", "#85b7a1")
+SURFACE = "#101c32"
+BORDER = "#2d5271"
+MUTED = "#b8cee5"
+LEVELS = ("#20344f", "#176085", "#1c8bb8", "#36c1d7", "#64efc4")
 FONT = "Segoe UI, Arial, sans-serif"
 
 
@@ -71,17 +69,6 @@ class PublicCalendar(HTMLParser):
         return days
 
 
-def verify_3d_calendar(image, days):
-    expected_count = sum(count for _, _, count in days)
-    expected_range = f"{days[0][0]} / {days[-1][0]}"
-    text = [(node.text or "").strip() for node in ET.parse(image).iter("{http://www.w3.org/2000/svg}text")]
-    index = next((index for index, value in enumerate(text) if value == "contributions"), None)
-    if (index is None or index == 0 or text[index - 1].replace(",", "") != str(expected_count)
-            or expected_range not in text):
-        raise SystemExit("Generated 3D calendar doesn't match the signed-out GitHub calendar")
-    print(f"Verified {expected_count} contributions for {expected_range}")
-
-
 def frame(width, height, title):
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
@@ -99,15 +86,17 @@ def stats_svg(days):
         run = run + 1 if count else 0
         longest = max(longest, run)
     peak = max(count for _, _, count in days)
-    stats = ((active, "Active days"), (longest, "Longest streak (days)"), (peak, "Busiest day (contributions)"))
+    stats = ((active, "Active days", "#8cdbff"),
+             (longest, "Longest streak (days)", "#68eac4"),
+             (peak, "Busiest day (contributions)", "#d6e9ff"))
     title = f"{active} active days, {longest}-day longest streak, {peak} contributions on the busiest day"
-    parts = [frame(630, 77, title), f'<path d="M210 16v45m210-45v45" stroke="{BORDER}"/>\n']
-    for i, (value, label) in enumerate(stats):
+    parts = [frame(630, 67, title), f'<path d="M210 14v39m210-39v39" stroke="{BORDER}"/>\n']
+    for i, (value, label, color) in enumerate(stats):
         x = i * 210 + 105
         parts.append(
             f'<g font-family="{FONT}" text-anchor="middle">'
-            f'<text x="{x}" y="34" font-size="25" font-weight="650" fill="{TEXT}">{value:,}</text>'
-            f'<text x="{x}" y="56" font-size="13" fill="{MUTED}">{label}</text></g>\n'
+            f'<text x="{x}" y="31" font-size="24" font-weight="700" fill="{color}">{value:,}</text>'
+            f'<text x="{x}" y="51" font-size="13" fill="{MUTED}">{label}</text></g>\n'
         )
     return "".join(parts) + "</svg>\n"
 
@@ -116,71 +105,86 @@ def snake_svg(days):
     first = days[0][0]
     sunday = first - timedelta(days=(first.weekday() + 1) % 7)
     columns = (days[-1][0] - sunday).days // 7 + 1
-    step = 14
-    left, top = 36, 49
+    step = 13
+    left, top = 32, 32
     width = left * 2 + (columns - 1) * step
     right = width - left
     last_row = top + 6 * step
-    bottom = last_row + 26
-    duration = 32
+    bottom = last_row + 24
+    duration = 22
 
     # A closed serpentine route visits the days, then returns along the outer edge.
     route = [f"M{left} {top}"]
     turn_length = math.pi * step / 2
     row_length = right - left
     for row in range(7):
-        y = top + row * step
         edge = left if row % 2 else right
         route.append(f"H{edge}")
         if row < 6:
-            route.append(f"a7 7 0 0 {int(row % 2 == 0)} 0 {step}")
+            route.append(f"a{step / 2:g} {step / 2:g} 0 0 {int(row % 2 == 0)} 0 {step}")
     route.append(f"h13 a8 8 0 0 1 8 8 v{bottom - last_row - 16} a8 8 0 0 1 -8 8")
     route.append(f"H{left - 13} a8 8 0 0 1 -8 -8 V{top + 8} a8 8 0 0 1 8 -8 H{left} Z")
     return_length = 26 + 16 * math.pi + (bottom - last_row - 16) + row_length + 26 + bottom - top - 16
     length = 7 * row_length + 6 * turn_length + return_length
     path = " ".join(route)
     title = f"Contribution snake across my public GitHub calendar, {first} to {days[-1][0]}"
-    parts = [frame(width, 199, title), '<style>@media (prefers-reduced-motion: reduce) {'
-             '.snake, .food { display: none; } }</style>\n', f'<defs><path id="route" d="{path}"/></defs>\n']
+    parts = [frame(width, 165, title), '<style>@media (prefers-reduced-motion: reduce) {'
+             '.snake, .eaten, .bite { display: none; } }</style>\n', f'<defs><path id="route" d="{path}"/></defs>\n']
     labels = {0: first.strftime("%b")}
     for day, _, _ in days:
         col = (day - sunday).days // 7
         if day.day == 1 and col >= 2:
             labels[col] = day.strftime("%b")
     parts.append(f'<g font-family="{FONT}" font-size="11" fill="{MUTED}">')
-    parts.extend(f'<text x="{left + col * step - 4}" y="29">{month}</text>' for col, month in labels.items())
+    parts.extend(f'<text x="{left + col * step - 4}" y="18">{month}</text>' for col, month in labels.items())
     parts.append("</g>\n")
     for day, level, count in days:
         offset = (day - sunday).days
         col, row = divmod(offset, 7)
         x, y = left + col * step, top + row * step
-        tile = f'x="{x - 5}" y="{y - 5}" width="10" height="10" rx="2"'
+        tile = f'x="{x - 4.5:g}" y="{y - 4.5:g}" width="9" height="9" rx="2"'
         parts.append(f'<rect {tile} fill="{LEVELS[level]}"/>')
         if count:
             in_row = (columns - col - 1) if row % 2 else col
             progress = max(.001, (row * (row_length + turn_length) + in_row * step) / length)
-            parts.append(f'<rect class="food" {tile} fill="{LEVELS[0]}" opacity="0">'
-                         f'<animate attributeName="opacity" values="0;0;1;1;0" dur="{duration}s" '
-                         f'keyTimes="0;{progress:.5f};{progress + .001:.5f};.986;1" repeatCount="indefinite"/></rect>')
+            parts.append(
+                f'<circle cx="{x}" cy="{y}" r="1.35" fill="#dcfff4" opacity=".76"/>'
+                f'<rect class="eaten" {tile} fill="{LEVELS[0]}" opacity="0">'
+                f'<animate attributeName="opacity" values="0;0;1;1;0" dur="{duration}s" '
+                f'keyTimes="0;{progress:.5f};{progress + .002:.5f};.975;1" repeatCount="indefinite"/></rect>'
+                f'<circle class="bite" cx="{x}" cy="{y}" r="6.1" fill="none" stroke="#85ffdc" '
+                f'stroke-width="1" opacity="0"><animate attributeName="opacity" values="0;0;.85;0;0" '
+                f'keyTimes="0;{progress:.5f};{progress + .002:.5f};{progress + .013:.5f};1" '
+                f'dur="{duration}s" repeatCount="indefinite"/></circle>'
+            )
         parts.append("\n")
+    parts.append('<g class="snake">')
+    for offset, span, thickness, color in (
+        (10, 3.5, 3.5, "#187da7"), (7.2, 3.7, 5.2, "#24add0"),
+        (4.3, 3.1, 7, "#36d9cc"), (2, 2, 8.5, "#63ebbf"),
+    ):
+        parts.append(
+            f'<path d="{path}" pathLength="1000" fill="none" stroke="{color}" stroke-width="{thickness}" '
+            f'stroke-linecap="round" stroke-dasharray="{span:g} {1000 - span:g}" stroke-dashoffset="{offset:g}">'
+            f'<animate attributeName="stroke-dashoffset" from="{offset:g}" to="{offset - 1000:g}" '
+            f'dur="{duration}s" repeatCount="indefinite"/></path>'
+        )
     parts.append(
-        f'<g class="snake"><path d="{path}" pathLength="1000" fill="none" stroke="#9bc9b6" '
-        f'stroke-width="6" stroke-linecap="round" stroke-dasharray="12 988" stroke-dashoffset="12">'
-        f'<animate attributeName="stroke-dashoffset" from="12" to="-988" dur="{duration}s" repeatCount="indefinite"/></path>'
         f'<g><animateMotion dur="{duration}s" repeatCount="indefinite" calcMode="paced" rotate="auto">'
-        '<mpath href="#route"/></animateMotion><rect x="-4" y="-4.5" width="11" height="9" rx="4" fill="#c9e6d9"/>'
-        '<circle cx="3.9" cy="-1.9" r=".9" fill="#203b34"/><circle cx="3.9" cy="1.9" r=".9" fill="#203b34"/>'
+        '<mpath href="#route"/></animateMotion><path d="M-5-4.7H2a5 5 0 0 1 0 9.4H-5Z" '
+        'fill="#80ffd2" stroke="#5ae4bb" stroke-width=".7"/>'
+        '<circle cx="3.9" cy="-2.05" r="1.15" fill="#0c293e"/><circle cx="3.9" cy="2.05" r="1.15" fill="#0c293e"/>'
         '</g></g>\n'
-        f'<text x="{left - 4}" y="182" fill="{MUTED}" font-family="{FONT}" font-size="11">Public activity · last 12 months</text>\n'
-        f'<g fill="{MUTED}" font-family="{FONT}" font-size="11"><text x="{right-110}" y="182">Less</text>'
-        + "".join(f'<rect x="{right-82+i*12}" y="173" width="9" height="9" rx="2" fill="{color}"/>' for i, color in enumerate(LEVELS))
-        + f'<text x="{right-18}" y="182">More</text></g>\n</svg>\n'
+        f'<text x="{left - 4}" y="152" fill="{MUTED}" font-family="{FONT}" font-size="11">Public activity · last 12 months</text>\n'
+        f'<g fill="{MUTED}" font-family="{FONT}" font-size="11"><text x="{right-110}" y="152">Less</text>'
+        + "".join(f'<rect x="{right-82+i*12}" y="143" width="9" height="9" rx="2" fill="{color}"/>' for i, color in enumerate(LEVELS))
+        + f'<text x="{right-18}" y="152">More</text></g>\n</svg>\n'
     )
     return "".join(parts)
 
 
 def main():
-    owner, image_path = sys.argv[1:]
+    owner, output_path = sys.argv[1:]
     if not re.fullmatch(r"[a-zA-Z0-9-]+", owner):
         raise SystemExit("Invalid GitHub profile name")
     request = urllib.request.Request(
@@ -191,10 +195,11 @@ def main():
     with urllib.request.urlopen(request, timeout=25) as response:
         calendar.feed(response.read().decode("utf-8"))
     days = calendar.days()
-    image = Path(image_path)
-    verify_3d_calendar(image, days)
-    image.with_name("contribution-snake.svg").write_text(snake_svg(days), encoding="utf-8")
-    image.with_name("contribution-stats.svg").write_text(stats_svg(days), encoding="utf-8")
+    output = Path(output_path)
+    output.mkdir(parents=True, exist_ok=True)
+    (output / "contribution-snake.svg").write_text(snake_svg(days), encoding="utf-8")
+    (output / "contribution-stats.svg").write_text(stats_svg(days), encoding="utf-8")
+    print(f"Generated activity graphics for {days[0][0]} through {days[-1][0]}")
 
 
 if __name__ == "__main__":

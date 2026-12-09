@@ -1,0 +1,39 @@
+name: Contribution snake
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-activity.yml
+      - .github/scripts/generate-activity.py
+  schedule:
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-graphics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Generate snake and stats from the public contribution calendar
+        env:
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate-activity.py "$PROFILE_OWNER" assets/activity
+      - name: Publish updated SVGs
+        run: |
+          git add -- assets/activity/contribution-snake.svg assets/activity/contribution-stats.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh contribution snake and stats'
+          git push origin HEAD:main

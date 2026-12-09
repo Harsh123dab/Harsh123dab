@@ -25,7 +25,7 @@
     <linearGradient id="surface" x2="100%" y2="100%">
       <stop stop-color="#211740"/><stop offset="1" stop-color="#0d2231"/>
     </linearGradient>
-    <linearGradient id="track">
+    <linearGradient id="track" gradientUnits="userSpaceOnUse" x1="32" y1="227" x2="924" y2="227">
       <stop stop-color="#8870e7"/><stop offset="1" stop-color="#51cddf"/>
     </linearGradient>
     <linearGradient id="scanner" x2="0%" y2="100%">

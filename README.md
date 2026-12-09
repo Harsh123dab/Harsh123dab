@@ -51,7 +51,7 @@ I’m also practicing **data structures and algorithms in C++** on [LeetCode](ht
 **Languages**
 
 <p>
-  <img src="assets/tech/c.svg" alt="C">
+  <img src="assets/tech/c.svg" alt="C programming language">
   <img src="assets/tech/cplusplus.svg" alt="C++">
   <img src="assets/tech/csharp.svg" alt="C#">
   <img src="assets/tech/typescript.svg" alt="TypeScript">

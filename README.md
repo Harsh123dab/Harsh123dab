@@ -148,16 +148,21 @@ A **zero_Alloc** team project with ShaderLab code in the public repository.
 
 ### 3D Contribution Calendar
 
-[![3D calendar of my public GitHub contributions, with activity and language breakdowns](profile-3d-contrib/profile-violet.svg)](https://github.com/Harsh123dab#js-contribution-activity)
+<p align="center">
+  <a href="https://github.com/Harsh123dab#js-contribution-activity"><img src="profile-3d-contrib/profile-slate.svg" width="600" alt="3D calendar of my public GitHub contributions, with activity and language breakdowns"></a>
+</p>
 
-Generated daily with [GitHub Profile 3D Contrib](https://github.com/yoshi389111/github-profile-3d-contrib).
+<p align="center">
+  <img src="profile-3d-contrib/contribution-stats.svg" width="600" alt="Public GitHub activity stats for the last year: active days, longest streak, and busiest day">
+</p>
 
-<details>
-<summary><strong>🏃 Parkour contribution replay</strong></summary>
+<sub>3D calendar by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a>. Refreshed daily with public activity data.</sub>
 
-[![Animated contribution run showing 105 public contributions across 19 active days through December 9, 2026](assets/contribution-run.svg)](https://github.com/Harsh123dab#js-contribution-activity)
+### Contribution Snake
 
-</details>
+<p align="center">
+  <img src="profile-3d-contrib/contribution-snake.svg" width="760" alt="Animated snake collecting active days from my public GitHub contribution calendar">
+</p>
 
 ---
 

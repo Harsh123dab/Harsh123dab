@@ -1,43 +1,16 @@
-<p align="center">
-  <img src="assets/blue/profile-wave.svg" width="100%" alt="Harsh Kumar · 3D Modeling and Game Development">
-</p>
+# Harsh Kumar
 
-<p align="center">
-  <img src="assets/blue/profile-typing.svg" width="620" alt="3D modeling and game development. Exploring software engineering and AR/VR. Practicing DSA in C++.">
-</p>
+**3D modeling and game development**
 
-<p align="center">
-  <a href="https://www.artstation.com/horse123dab"><img src="assets/blue/profile-artstation.svg" alt="Artstation"></a>
-  <a href="https://www.linkedin.com/in/harsh-kumar13874"><img src="assets/blue/profile-linkedin.svg" alt="Linkedin"></a>
-  <a href="https://leetcode.com/u/Dp9GnCu92L/"><img src="assets/blue/profile-leetcode.svg" alt="Leetcode"></a>
-  <a href="#-featured-projects"><img src="assets/blue/profile-projects.svg" alt="Projects"></a>
-</p>
+[Projects](#featured-projects) · [Tech Stack](#tech-stack) · [Activity](#github-activity) · [Contact](#lets-connect)
 
----
+## About Me
 
-## 👋 About Me
+I’m a B.Tech student. I build 3D assets and environments in Blender and develop gameplay in Unreal Engine and Unity.
 
-I’m a B.Tech student. **3D modeling and game development** are my strongest areas. I work in Blender, Unreal Engine, and Unity, building 3D assets, environments, and gameplay systems.
+I’m exploring software engineering and AR/VR. I practice data structures and algorithms in C++ on [LeetCode](https://leetcode.com/u/Dp9GnCu92L/) and follow [Striver’s DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet).
 
-I’m exploring **software engineering (SDE)** and **AR/VR**. I’m interested in how the environments and interactions I build for games carry over to immersive experiences.
-
-I’m also practicing **data structures and algorithms in C++** on [LeetCode](https://leetcode.com/u/Dp9GnCu92L/), following [Striver’s DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet).
-
-<details>
-<summary><strong>What I build and what I’m learning</strong></summary>
-
-| Area | Focus |
-| :--- | :--- |
-| **3D modeling** | Creating modular assets and building environments in Blender. |
-| **Game development** | Using Unreal Engine Blueprints and Unity to make playable levels and gameplay systems. |
-| **Software engineering** | Building programming fundamentals through data structures and algorithms in C++. |
-| **AR/VR** | Exploring how 3D assets, environments, and game interactions translate to immersive projects. |
-
-</details>
-
----
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 **3D & game development**
 
@@ -78,8 +51,6 @@ I’m also practicing **data structures and algorithms in C++** on [LeetCode](ht
   <img src="assets/blue/tech/postgresql.svg" alt="PostgreSQL">
 </p>
 
-KYZEN uses PostgreSQL and SQL through Supabase, along with Auth, Storage, and Edge Functions.
-
 **Developer tools & deployment**
 
 <p>
@@ -89,62 +60,45 @@ KYZEN uses PostgreSQL and SQL through Supabase, along with Auth, Storage, and Ed
   <img src="assets/blue/tech/vscode.svg" alt="VS Code">
 </p>
 
----
+## Featured Projects
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### First-Person Parkour Level
+<details open>
+<summary><strong>First-Person Parkour Level</strong> · Unreal Engine</summary>
 
 An Unreal Engine speedrun level. I made and optimized modular assets in Blender, set up the lighting, and built the core gameplay in Blueprints.
 
-**Unreal Engine · Blueprints · Blender**
+[ArtStation showcase](https://www.artstation.com/artwork/y4rgYO) · [Source code](https://github.com/Harsh123dab/SpeedRun_Level)
 
-[Watch the showcase ↗](https://www.artstation.com/artwork/y4rgYO) · [View source ↗](https://github.com/Harsh123dab/SpeedRun_Level)
+</details>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><strong>Trapped 2.0</strong> · Unity and C#</summary>
 
-### Trapped 2.0
+A multi-level escape game from the GFG KIIT Game Dev team. I worked on assets and worldbuilding for its puzzle environments.
 
-A multi-level escape game from the GFG KIIT Game Dev team. I worked on **assets and worldbuilding** for its puzzle environments.
+[Team repository](https://github.com/vivek-0320/Trapped_2.0)
 
-**Unity · C# · Blender**
+</details>
 
-[View team repository ↗](https://github.com/vivek-0320/Trapped_2.0)
+<details>
+<summary><strong>Pixel Rogue Survivor</strong> · Unity 6</summary>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[Source code](https://github.com/Harsh123dab/Pixel_Rogue_Survivor)
 
-### Pixel Rogue Survivor
+</details>
 
-A game project built in **Unity 6**.
+<details>
+<summary><strong>Overkill</strong> · zero_Alloc</summary>
 
-[View source ↗](https://github.com/Harsh123dab/Pixel_Rogue_Survivor)
+A team project with ShaderLab code in the public repository.
 
-</td>
-<td width="50%" valign="top">
+[Team repository](https://github.com/JACKARPANJACK/Overkill)
 
-### Overkill
+</details>
 
-A **zero_Alloc** team project with ShaderLab code in the public repository.
+## GitHub Activity
 
-[View team repository ↗](https://github.com/JACKARPANJACK/Overkill)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Activity
-
-[View live contribution history ↗](https://github.com/Harsh123dab#js-contribution-activity) · [Browse repositories ↗](https://github.com/Harsh123dab?tab=repositories)
+[View live contribution history ↗](https://github.com/Harsh123dab#js-contribution-activity)
 
 ### Contribution Snake
 
@@ -158,14 +112,14 @@ A **zero_Alloc** team project with ShaderLab code in the public repository.
 
 <sub><a href="https://github.com/Harsh123dab/Harsh123dab/actions/workflows/profile-activity.yml">Updated daily from public GitHub activity</a></sub>
 
----
+## Let’s Connect
 
-<div align="center">
-
-## 🤝 Let’s Connect
-
-[ArtStation](https://www.artstation.com/horse123dab) · [LinkedIn](https://www.linkedin.com/in/harsh-kumar13874) · [LeetCode](https://leetcode.com/u/Dp9GnCu92L/)
-
-</div>
-
-<img src="assets/blue/profile-footer.svg" width="100%" alt="">
+<p>
+  <a href="mailto:harsh.kumar13874@gmail.com" title="Email Harsh Kumar"><img src="assets/contact/email.svg" width="16" height="16" alt="">&nbsp;Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.artstation.com/horse123dab" title="View my 3D portfolio"><img src="assets/contact/artstation.svg" width="16" height="16" alt="">&nbsp;ArtStation</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/harsh-kumar13874" title="Connect on LinkedIn"><img src="assets/contact/linkedin.svg" width="16" height="16" alt="">&nbsp;LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/Dp9GnCu92L/" title="View my coding practice"><img src="assets/contact/leetcode.svg" width="16" height="16" alt="">&nbsp;LeetCode</a>
+</p>

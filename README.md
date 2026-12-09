@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/profile-wave.svg" width="100%" alt="Harsh Kumar · 3D Modeling and Game Development">
+  <img src="assets/slate/profile-wave.svg" width="100%" alt="Harsh Kumar · 3D Modeling and Game Development">
 </p>
 
 <p align="center">
-  <img src="assets/profile-typing.svg" width="620" alt="3D modeling and game development. Exploring software engineering and AR/VR. Practicing DSA in C++.">
+  <img src="assets/slate/profile-typing.svg" width="620" alt="3D modeling and game development. Exploring software engineering and AR/VR. Practicing DSA in C++.">
 </p>
 
 <p align="center">
-  <a href="https://www.artstation.com/horse123dab"><img src="assets/profile-artstation.svg" alt="Artstation"></a>
-  <a href="https://www.linkedin.com/in/harsh-kumar13874"><img src="assets/profile-linkedin.svg" alt="Linkedin"></a>
-  <a href="https://leetcode.com/u/Dp9GnCu92L/"><img src="assets/profile-leetcode.svg" alt="Leetcode"></a>
-  <a href="#-featured-projects"><img src="assets/profile-projects.svg" alt="Projects"></a>
+  <a href="https://www.artstation.com/horse123dab"><img src="assets/slate/profile-artstation.svg" alt="Artstation"></a>
+  <a href="https://www.linkedin.com/in/harsh-kumar13874"><img src="assets/slate/profile-linkedin.svg" alt="Linkedin"></a>
+  <a href="https://leetcode.com/u/Dp9GnCu92L/"><img src="assets/slate/profile-leetcode.svg" alt="Leetcode"></a>
+  <a href="#-featured-projects"><img src="assets/slate/profile-projects.svg" alt="Projects"></a>
 </p>
 
 ---
@@ -42,40 +42,40 @@ I’m also practicing **data structures and algorithms in C++** on [LeetCode](ht
 **3D & game development**
 
 <p>
-  <img src="assets/tech/blender.svg" alt="Blender">
-  <img src="assets/tech/unrealengine.svg" alt="Unreal Engine">
-  <img src="assets/tech/unity.svg" alt="Unity">
-  <img src="assets/tech/figma.svg" alt="Figma">
+  <img src="assets/slate/tech/blender.svg" alt="Blender">
+  <img src="assets/slate/tech/unrealengine.svg" alt="Unreal Engine">
+  <img src="assets/slate/tech/unity.svg" alt="Unity">
+  <img src="assets/slate/tech/figma.svg" alt="Figma">
 </p>
 
 **Languages**
 
 <p>
-  <img src="assets/tech/c.svg" alt="C programming language">
-  <img src="assets/tech/cplusplus.svg" alt="C++">
-  <img src="assets/tech/csharp.svg" alt="C#">
-  <img src="assets/tech/typescript.svg" alt="TypeScript">
-  <img src="assets/tech/javascript.svg" alt="JavaScript">
-  <img src="assets/tech/python.svg" alt="Python">
+  <img src="assets/slate/tech/c.svg" alt="C programming language">
+  <img src="assets/slate/tech/cplusplus.svg" alt="C++">
+  <img src="assets/slate/tech/csharp.svg" alt="C#">
+  <img src="assets/slate/tech/typescript.svg" alt="TypeScript">
+  <img src="assets/slate/tech/javascript.svg" alt="JavaScript">
+  <img src="assets/slate/tech/python.svg" alt="Python">
 </p>
 
 **Frontend**
 
 <p>
-  <img src="assets/tech/react.svg" alt="React">
-  <img src="assets/tech/reactrouter.svg" alt="React Router">
-  <img src="assets/tech/vitejs.svg" alt="Vite">
-  <img src="assets/tech/tailwindcss.svg" alt="Tailwind CSS">
-  <img src="assets/tech/html5.svg" alt="HTML5">
-  <img src="assets/tech/css3.svg" alt="CSS3">
-  <img src="assets/tech/threejs.svg" alt="Three.js">
+  <img src="assets/slate/tech/react.svg" alt="React">
+  <img src="assets/slate/tech/reactrouter.svg" alt="React Router">
+  <img src="assets/slate/tech/vitejs.svg" alt="Vite">
+  <img src="assets/slate/tech/tailwindcss.svg" alt="Tailwind CSS">
+  <img src="assets/slate/tech/html5.svg" alt="HTML5">
+  <img src="assets/slate/tech/css3.svg" alt="CSS3">
+  <img src="assets/slate/tech/threejs.svg" alt="Three.js">
 </p>
 
 **Backend & data**
 
 <p>
-  <img src="assets/tech/supabase.svg" alt="Supabase">
-  <img src="assets/tech/postgresql.svg" alt="PostgreSQL">
+  <img src="assets/slate/tech/supabase.svg" alt="Supabase">
+  <img src="assets/slate/tech/postgresql.svg" alt="PostgreSQL">
 </p>
 
 KYZEN uses PostgreSQL and SQL through Supabase, along with Auth, Storage, and Edge Functions.
@@ -83,10 +83,10 @@ KYZEN uses PostgreSQL and SQL through Supabase, along with Auth, Storage, and Ed
 **Developer tools & deployment**
 
 <p>
-  <img src="assets/tech/vercel.svg" alt="Vercel">
-  <img src="assets/tech/git.svg" alt="Git">
-  <img src="assets/tech/github.svg" alt="GitHub">
-  <img src="assets/tech/vscode.svg" alt="VS Code">
+  <img src="assets/slate/tech/vercel.svg" alt="Vercel">
+  <img src="assets/slate/tech/git.svg" alt="Git">
+  <img src="assets/slate/tech/github.svg" alt="GitHub">
+  <img src="assets/slate/tech/vscode.svg" alt="VS Code">
 </p>
 
 ---
@@ -174,4 +174,4 @@ A **zero_Alloc** team project with ShaderLab code in the public repository.
 
 </div>
 
-<img src="assets/profile-footer.svg" width="100%" alt="">
+<img src="assets/slate/profile-footer.svg" width="100%" alt="">

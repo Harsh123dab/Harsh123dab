@@ -23,8 +23,8 @@
     <clipPath id="type1"><rect class="mask1" x="103" y="5" width="494" height="42"/></clipPath>
     <clipPath id="type2"><rect class="mask2" x="213.5" y="5" width="273" height="42"/></clipPath>
   </defs>
-  <rect x="2" y="3" width="696" height="46" rx="9" fill="#172127" stroke="#31434a"/>
-  <g font-family="monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#c0d6cf">
+  <rect x="2" y="3" width="696" height="46" rx="12" fill="#1d1634"/>
+  <g font-family="monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#dbc8ff">
     <text class="line0" x="350" y="34" opacity="1" clip-path="url(#type0)" textLength="390" lengthAdjust="spacingAndGlyphs">3D Modeling + Game Development</text>
     <text class="line1" x="350" y="34" opacity="0" clip-path="url(#type1)" textLength="494" lengthAdjust="spacingAndGlyphs">Exploring Software Engineering + AR/VR</text>
     <text class="line2" x="350" y="34" opacity="0" clip-path="url(#type2)" textLength="273" lengthAdjust="spacingAndGlyphs">Practicing DSA in C++</text>

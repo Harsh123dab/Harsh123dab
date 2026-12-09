@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 288" width="960" height="288" role="img" aria-labelledby="title desc">
+  <title id="title">Harsh Kumar</title>
+  <desc id="desc">Game development and 3D art. A mint wireframe landscape with a light sweeping through it.</desc>
+  <style>
+    .scan { animation: scan 6s ease-in-out infinite; }
+    .vertex { animation: vertex 3s ease-in-out infinite alternate; }
+    @keyframes scan {
+      0%, 100% { transform: translateX(0); opacity: 0; }
+      18%, 75% { opacity: .85; }
+      85% { transform: translateX(305px); opacity: 0; }
+    }
+    @keyframes vertex { from { opacity: .45; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .scan, .vertex { animation: none; }
+      .scan { opacity: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="back" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101c24"/>
+      <stop offset="1" stop-color="#091217"/>
+    </linearGradient>
+    <radialGradient id="atmosphere">
+      <stop stop-color="#53e4bd" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#53e4bd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mesh" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b6ffe9"/>
+      <stop offset="1" stop-color="#3aa795" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#9affe1" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9affe1" stop-opacity=".29"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#84b9b6" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect x="1" y="1" width="958" height="286" rx="20"/></clipPath>
+    <clipPath id="scene"><rect x="538" y="26" width="380" height="236" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="960" height="288" fill="url(#back)"/>
+    <path d="M0 249H960" stroke="#20333b"/>
+    <path d="M0 249H501" stroke="#68d6b5" stroke-opacity=".52"/>
+    <path d="M0 262H456" stroke="#253b41"/>
+    <rect x="538" y="26" width="380" height="236" rx="11" fill="url(#grid)" stroke="#304951"/>
+    <g clip-path="url(#scene)">
+      <ellipse cx="743" cy="142" rx="190" ry="128" fill="url(#atmosphere)"/>
+      <path d="M538 198H918M571 224H886M617 247H840M575 247L664 198M646 247L698 198M728 247V198M810 247L760 198M880 247L794 198" fill="none" stroke="#42736d" stroke-opacity=".46"/>
+      <path d="M570 198L638 135L673 151L728 75L763 118L787 109L889 198L823 220L733 235L644 223Z" fill="#0d292a" fill-opacity=".85"/>
+      <g fill="none" stroke="url(#mesh)" stroke-width="1.55" stroke-linejoin="round">
+        <path d="M570 198L638 135L673 151L728 75L763 118L787 109L889 198L823 220L733 235L644 223Z"/>
+        <path d="M570 198L657 191L638 135M657 191L673 151L723 165L728 75M657 191L723 165L733 235M644 223L657 191L733 235M723 165L763 118L793 175L787 109M723 165L793 175L733 235M793 175L823 220L733 235M793 175L889 198"/>
+      </g>
+      <g class="vertex" fill="#bdffe8">
+        <circle cx="728" cy="75" r="3.4"/>
+        <circle cx="638" cy="135" r="2.8"/>
+        <circle cx="723" cy="165" r="3"/>
+        <circle cx="793" cy="175" r="3"/>
+        <circle cx="787" cy="109" r="2.8"/>
+        <circle cx="733" cy="235" r="2.6"/>
+      </g>
+      <g class="scan" opacity="0">
+        <path d="M555 26H590V262H555Z" fill="url(#beam)"/>
+        <path d="M590 26V262" stroke="#a9ffe4" stroke-opacity=".7"/>
+      </g>
+      <path d="M554 55V42H567M889 42H902V55M554 233V246H567M889 246H902V233" fill="none" stroke="#84eacb" stroke-opacity=".7" stroke-width="1.5"/>
+    </g>
+    <rect x="42" y="76" width="32" height="4" rx="2" fill="#82f3cb"/>
+    <text x="40" y="151" fill="#f1f8f7" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="67" letter-spacing="-2">Harsh Kumar</text>
+    <text x="43" y="195" fill="#a9cec7" font-family="Segoe UI, Arial, sans-serif" font-size="25">Game development and 3D art</text>
+  </g>
+  <rect x="1" y="1" width="958" height="286" rx="20" fill="none" stroke="#37545a"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 232" width="960" height="232" role="img" aria-labelledby="title">
+  <title id="title">Harsh Kumar · 3D Modeling and Game Development</title>
+  <defs>
+    <linearGradient id="wave" x2="100%" y2="85%">
+      <stop stop-color="#49219b"/><stop offset=".53" stop-color="#633ccb"/><stop offset="1" stop-color="#09748f"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#9d71ff"/><stop offset=".55" stop-color="#c1a4ff"/><stop offset="1" stop-color="#65eaff"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <path d="M16 0H944Q960 0 960 16V180C839 142 767 218 636 208C520 199 421 168 295 180C174 192 105 232 0 202V16Q0 0 16 0Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="232" fill="url(#wave)"/>
+    <path d="M-40 108L112 30L219 98L110 169ZM112 30L110 169M-40 108L62 122L219 98M960 41L901 19L797 104L869 172L1001 82ZM901 19L869 172L1001 82M797 104L925 108" fill="none" stroke="#ede3ff" stroke-opacity=".19" stroke-width="1.3"/>
+    <path d="M-4 171C135 227 215 148 359 158S563 205 688 184S842 138 966 162V232H-4Z" fill="url(#edge)" opacity=".25"/>
+    <path d="M-6 190C145 239 235 173 345 177S523 226 662 214S827 156 966 184V237H-6Z" fill="url(#edge)" opacity=".71"/>
+    <text x="480" y="91" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="750" letter-spacing="-2" fill="#fffaff">Harsh Kumar</text>
+    <text x="480" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" fill="#fcf5ff">3D Modeling &amp; Game Development</text>
+  </g>
+</svg>

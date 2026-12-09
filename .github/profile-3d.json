@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-violet.svg",
+  "backgroundColor": "#151128",
+  "foregroundColor": "#eadfff",
+  "strongColor": "#ffffff",
+  "weakColor": "#c3b0df",
+  "radarColor": "#62deef",
+  "growingAnimation": true,
+  "contribColors": [
+    "#30274d",
+    "#6749a3",
+    "#936ae1",
+    "#c1a1ff",
+    "#82ecff"
+  ]
+}

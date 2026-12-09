@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/profile-3d.yml
       - .github/profile-3d.json
+      - .github/scripts/verify-public-calendar.py
   schedule:
     - cron: '0 18 * * *'
   workflow_dispatch:
@@ -30,6 +31,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d.json
+      - name: Verify against signed-out GitHub
+        env:
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/verify-public-calendar.py "$PROFILE_OWNER" profile-3d-contrib/profile-violet.svg
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: profile-calendar

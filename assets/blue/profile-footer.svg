@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 23" width="960" height="23">
+  <defs>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="0" x2="960" y1="11.5" y2="11.5">
+      <stop stop-color="#4068b1"/><stop offset=".55" stop-color="#3e92b1"/><stop offset="1" stop-color="#44a98d"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 11.5h452m56 0h452" fill="none" stroke="url(#accent)"/>
+  <path d="M474 11.5h12" fill="none" stroke="#64dfbd" stroke-width="2" stroke-linecap="round"/>
+</svg>

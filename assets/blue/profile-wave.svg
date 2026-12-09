@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 172" width="960" height="172" role="img" aria-labelledby="title">
+  <title id="title">Harsh Kumar · 3D Modeling and Game Development</title>
+  <defs>
+    <linearGradient id="navy" x2="100%" y2="90%">
+      <stop stop-color="#142f61"/>
+      <stop offset=".54" stop-color="#183f7a"/>
+      <stop offset="1" stop-color="#114c62"/>
+    </linearGradient>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="40" x2="920" y1="1" y2="1">
+      <stop stop-color="#548dff"/>
+      <stop offset=".6" stop-color="#63caff"/>
+      <stop offset="1" stop-color="#6ce8c6"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="959" height="171" rx="15" fill="url(#navy)" stroke="#457eac"/>
+  <path d="M16 1h928" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M44 42h32" stroke="#70e8c6" stroke-width="3" stroke-linecap="round"/>
+  <text x="42" y="91" font-family="Segoe UI, Arial, sans-serif" font-size="55" font-weight="700" letter-spacing="-1.7" fill="#f4faff">Harsh Kumar</text>
+  <text x="45" y="127" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#c6e5ff">3D Modeling &amp; Game Development</text>
+  <g stroke="#8cdcff" stroke-width="1.4" stroke-linejoin="round">
+    <path d="m808 27 65 36-65 36-65-36Z" fill="#80dcff" fill-opacity=".21"/>
+    <path d="m743 63 65 36v46l-65-36Z" fill="#75afff" fill-opacity=".14"/>
+    <path d="m808 99 65-36v46l-65 36Z" fill="#60edc6" fill-opacity=".13"/>
+    <path d="m712 119 96 51 96-51M808 27v43m-65 39 65-39 65 39" fill="none" stroke-opacity=".35"/>
+  </g>
+</svg>

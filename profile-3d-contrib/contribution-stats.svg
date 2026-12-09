@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="77" viewBox="0 0 630 77" role="img" aria-labelledby="title">
-<title id="title">113 active days, 9-day longest streak, 43 contributions on the busiest day</title>
-<rect x=".5" y=".5" width="629" height="76" rx="12" fill="#131d23" stroke="#2b3c43"/>
-<path d="M210 16v45m210-45v45" stroke="#2b3c43"/>
-<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle"><text x="105" y="34" font-size="25" font-weight="650" fill="#eaf2ef">113</text><text x="105" y="56" font-size="13" fill="#a4b7b5">Active days</text></g>
-<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle"><text x="315" y="34" font-size="25" font-weight="650" fill="#eaf2ef">9</text><text x="315" y="56" font-size="13" fill="#a4b7b5">Longest streak (days)</text></g>
-<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle"><text x="525" y="34" font-size="25" font-weight="650" fill="#eaf2ef">43</text><text x="525" y="56" font-size="13" fill="#a4b7b5">Busiest day (contributions)</text></g>
-</svg>

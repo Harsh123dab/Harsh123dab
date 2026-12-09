@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/slate/profile-wave.svg" width="100%" alt="Harsh Kumar · 3D Modeling and Game Development">
+  <img src="assets/blue/profile-wave.svg" width="100%" alt="Harsh Kumar · 3D Modeling and Game Development">
 </p>
 
 <p align="center">
-  <img src="assets/slate/profile-typing.svg" width="620" alt="3D modeling and game development. Exploring software engineering and AR/VR. Practicing DSA in C++.">
+  <img src="assets/blue/profile-typing.svg" width="620" alt="3D modeling and game development. Exploring software engineering and AR/VR. Practicing DSA in C++.">
 </p>
 
 <p align="center">
-  <a href="https://www.artstation.com/horse123dab"><img src="assets/slate/profile-artstation.svg" alt="Artstation"></a>
-  <a href="https://www.linkedin.com/in/harsh-kumar13874"><img src="assets/slate/profile-linkedin.svg" alt="Linkedin"></a>
-  <a href="https://leetcode.com/u/Dp9GnCu92L/"><img src="assets/slate/profile-leetcode.svg" alt="Leetcode"></a>
-  <a href="#-featured-projects"><img src="assets/slate/profile-projects.svg" alt="Projects"></a>
+  <a href="https://www.artstation.com/horse123dab"><img src="assets/blue/profile-artstation.svg" alt="Artstation"></a>
+  <a href="https://www.linkedin.com/in/harsh-kumar13874"><img src="assets/blue/profile-linkedin.svg" alt="Linkedin"></a>
+  <a href="https://leetcode.com/u/Dp9GnCu92L/"><img src="assets/blue/profile-leetcode.svg" alt="Leetcode"></a>
+  <a href="#-featured-projects"><img src="assets/blue/profile-projects.svg" alt="Projects"></a>
 </p>
 
 ---
@@ -42,40 +42,40 @@ I’m also practicing **data structures and algorithms in C++** on [LeetCode](ht
 **3D & game development**
 
 <p>
-  <img src="assets/slate/tech/blender.svg" alt="Blender">
-  <img src="assets/slate/tech/unrealengine.svg" alt="Unreal Engine">
-  <img src="assets/slate/tech/unity.svg" alt="Unity">
-  <img src="assets/slate/tech/figma.svg" alt="Figma">
+  <img src="assets/blue/tech/blender.svg" alt="Blender">
+  <img src="assets/blue/tech/unrealengine.svg" alt="Unreal Engine">
+  <img src="assets/blue/tech/unity.svg" alt="Unity">
+  <img src="assets/blue/tech/figma.svg" alt="Figma">
 </p>
 
 **Languages**
 
 <p>
-  <img src="assets/slate/tech/c.svg" alt="C programming language">
-  <img src="assets/slate/tech/cplusplus.svg" alt="C++">
-  <img src="assets/slate/tech/csharp.svg" alt="C#">
-  <img src="assets/slate/tech/typescript.svg" alt="TypeScript">
-  <img src="assets/slate/tech/javascript.svg" alt="JavaScript">
-  <img src="assets/slate/tech/python.svg" alt="Python">
+  <img src="assets/blue/tech/c.svg" alt="C programming language">
+  <img src="assets/blue/tech/cplusplus.svg" alt="C++">
+  <img src="assets/blue/tech/csharp.svg" alt="C#">
+  <img src="assets/blue/tech/typescript.svg" alt="TypeScript">
+  <img src="assets/blue/tech/javascript.svg" alt="JavaScript">
+  <img src="assets/blue/tech/python.svg" alt="Python">
 </p>
 
 **Frontend**
 
 <p>
-  <img src="assets/slate/tech/react.svg" alt="React">
-  <img src="assets/slate/tech/reactrouter.svg" alt="React Router">
-  <img src="assets/slate/tech/vitejs.svg" alt="Vite">
-  <img src="assets/slate/tech/tailwindcss.svg" alt="Tailwind CSS">
-  <img src="assets/slate/tech/html5.svg" alt="HTML5">
-  <img src="assets/slate/tech/css3.svg" alt="CSS3">
-  <img src="assets/slate/tech/threejs.svg" alt="Three.js">
+  <img src="assets/blue/tech/react.svg" alt="React">
+  <img src="assets/blue/tech/reactrouter.svg" alt="React Router">
+  <img src="assets/blue/tech/vitejs.svg" alt="Vite">
+  <img src="assets/blue/tech/tailwindcss.svg" alt="Tailwind CSS">
+  <img src="assets/blue/tech/html5.svg" alt="HTML5">
+  <img src="assets/blue/tech/css3.svg" alt="CSS3">
+  <img src="assets/blue/tech/threejs.svg" alt="Three.js">
 </p>
 
 **Backend & data**
 
 <p>
-  <img src="assets/slate/tech/supabase.svg" alt="Supabase">
-  <img src="assets/slate/tech/postgresql.svg" alt="PostgreSQL">
+  <img src="assets/blue/tech/supabase.svg" alt="Supabase">
+  <img src="assets/blue/tech/postgresql.svg" alt="PostgreSQL">
 </p>
 
 KYZEN uses PostgreSQL and SQL through Supabase, along with Auth, Storage, and Edge Functions.
@@ -83,10 +83,10 @@ KYZEN uses PostgreSQL and SQL through Supabase, along with Auth, Storage, and Ed
 **Developer tools & deployment**
 
 <p>
-  <img src="assets/slate/tech/vercel.svg" alt="Vercel">
-  <img src="assets/slate/tech/git.svg" alt="Git">
-  <img src="assets/slate/tech/github.svg" alt="GitHub">
-  <img src="assets/slate/tech/vscode.svg" alt="VS Code">
+  <img src="assets/blue/tech/vercel.svg" alt="Vercel">
+  <img src="assets/blue/tech/git.svg" alt="Git">
+  <img src="assets/blue/tech/github.svg" alt="GitHub">
+  <img src="assets/blue/tech/vscode.svg" alt="VS Code">
 </p>
 
 ---
@@ -146,23 +146,17 @@ A **zero_Alloc** team project with ShaderLab code in the public repository.
 
 [View live contribution history ↗](https://github.com/Harsh123dab#js-contribution-activity) · [Browse repositories ↗](https://github.com/Harsh123dab?tab=repositories)
 
-### 3D Contribution Calendar
-
-<p align="center">
-  <a href="https://github.com/Harsh123dab#js-contribution-activity"><img src="profile-3d-contrib/profile-slate.svg" width="600" alt="3D calendar of my public GitHub contributions, with activity and language breakdowns"></a>
-</p>
-
-<p align="center">
-  <img src="profile-3d-contrib/contribution-stats.svg" width="600" alt="Public GitHub activity stats for the last year: active days, longest streak, and busiest day">
-</p>
-
-<sub>3D calendar by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a>. Refreshed daily with public activity data.</sub>
-
 ### Contribution Snake
 
 <p align="center">
-  <img src="profile-3d-contrib/contribution-snake.svg" width="760" alt="Animated snake collecting active days from my public GitHub contribution calendar">
+  <img src="assets/activity/contribution-snake.svg" width="690" alt="An animated contribution snake collecting active days from my public GitHub calendar">
 </p>
+
+<p align="center">
+  <img src="assets/activity/contribution-stats.svg" width="590" alt="Activity stats for the last year: active days, longest streak, and busiest day">
+</p>
+
+<sub><a href="https://github.com/Harsh123dab/Harsh123dab/actions/workflows/profile-activity.yml">Updated daily from public GitHub activity</a></sub>
 
 ---
 
@@ -174,4 +168,4 @@ A **zero_Alloc** team project with ShaderLab code in the public repository.
 
 </div>
 
-<img src="assets/slate/profile-footer.svg" width="100%" alt="">
+<img src="assets/blue/profile-footer.svg" width="100%" alt="">

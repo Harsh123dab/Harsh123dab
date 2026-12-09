@@ -41,9 +41,53 @@ I’m also practicing **data structures and algorithms in C++** on [LeetCode](ht
 
 **3D & game development**
 
-<img src="assets/game-dev-tools.svg" width="690" alt="Blender, Unreal Engine, Unity, and C#">
+<p>
+  <img src="assets/tech/blender.svg" alt="Blender">
+  <img src="assets/tech/unrealengine.svg" alt="Unreal Engine">
+  <img src="assets/tech/unity.svg" alt="Unity">
+  <img src="assets/tech/figma.svg" alt="Figma">
+</p>
 
-**Programming practice** · C++ and data structures & algorithms
+**Languages**
+
+<p>
+  <img src="assets/tech/c.svg" alt="C">
+  <img src="assets/tech/cplusplus.svg" alt="C++">
+  <img src="assets/tech/csharp.svg" alt="C#">
+  <img src="assets/tech/typescript.svg" alt="TypeScript">
+  <img src="assets/tech/javascript.svg" alt="JavaScript">
+  <img src="assets/tech/python.svg" alt="Python">
+</p>
+
+**Frontend**
+
+<p>
+  <img src="assets/tech/react.svg" alt="React">
+  <img src="assets/tech/reactrouter.svg" alt="React Router">
+  <img src="assets/tech/vitejs.svg" alt="Vite">
+  <img src="assets/tech/tailwindcss.svg" alt="Tailwind CSS">
+  <img src="assets/tech/html5.svg" alt="HTML5">
+  <img src="assets/tech/css3.svg" alt="CSS3">
+  <img src="assets/tech/threejs.svg" alt="Three.js">
+</p>
+
+**Backend & data**
+
+<p>
+  <img src="assets/tech/supabase.svg" alt="Supabase">
+  <img src="assets/tech/postgresql.svg" alt="PostgreSQL">
+</p>
+
+KYZEN uses PostgreSQL and SQL through Supabase, along with Auth, Storage, and Edge Functions.
+
+**Developer tools & deployment**
+
+<p>
+  <img src="assets/tech/vercel.svg" alt="Vercel">
+  <img src="assets/tech/git.svg" alt="Git">
+  <img src="assets/tech/github.svg" alt="GitHub">
+  <img src="assets/tech/vscode.svg" alt="VS Code">
+</p>
 
 ---
 
@@ -104,7 +148,7 @@ A **zero_Alloc** team project with ShaderLab code in the public repository.
 
 ### 🏃 Contribution Run
 
-[![Animated snapshot of 105 public GitHub contributions through December 9, 2026](assets/contribution-run.svg)](https://github.com/Harsh123dab#js-contribution-activity)
+[![Animated contribution run showing 105 public contributions across 19 active days through December 9, 2026](assets/contribution-run.svg)](https://github.com/Harsh123dab#js-contribution-activity)
 
 ---
 

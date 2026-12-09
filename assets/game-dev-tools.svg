@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 87" width="720" height="87" role="img" aria-labelledby="title">
+  <title id="title">Blender, Unreal Engine, Unity, and C#</title>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">
+    <g transform="translate(0 3)">
+      <rect x="1" y="1" width="166" height="69" rx="12" fill="#1e1932" stroke="#5b3b81"/>
+      <path d="M17 39L29 32L41 39L29 46ZM17 32L29 25L41 32L29 39Z" fill="none" stroke="#ffb980" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="51" y="41" fill="#f6e5ff">Blender</text>
+    </g>
+    <g transform="translate(181 3)">
+      <rect x="1" y="1" width="166" height="69" rx="12" fill="#1e1932" stroke="#5b3b81"/>
+      <path d="M18 44L29 26L40 44ZM23 37H35" fill="none" stroke="#cbb2ff" stroke-width="1.7" stroke-linejoin="round"/>
+      <text x="49" y="41" fill="#f6e5ff">Unreal Engine</text>
+    </g>
+    <g transform="translate(362 3)">
+      <rect x="1" y="1" width="166" height="69" rx="12" fill="#132638" stroke="#305f77"/>
+      <path d="M29 24L41 31V43L29 50L17 43V31ZM29 37L41 31M29 37L17 31M29 37V50" fill="none" stroke="#9cefff" stroke-width="1.65" stroke-linejoin="round"/>
+      <text x="51" y="41" fill="#edfbff">Unity</text>
+    </g>
+    <g transform="translate(543 3)">
+      <rect x="1" y="1" width="174" height="69" rx="12" fill="#132638" stroke="#305f77"/>
+      <path d="M22 29L16 36L22 43M36 29L42 36L36 43M31 27L27 45" fill="none" stroke="#9cefff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="52" y="41" fill="#edfbff">C#</text>
+    </g>
+  </g>
+</svg>

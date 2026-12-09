@@ -111,7 +111,7 @@ def snake_svg(days):
     right = width - left
     last_row = top + 6 * step
     bottom = last_row + 24
-    duration = 22
+    duration = 26
 
     # A closed serpentine route visits the days, then returns along the outer edge.
     route = [f"M{left} {top}"]

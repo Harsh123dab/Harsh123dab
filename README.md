@@ -6,9 +6,9 @@
 
 ## About Me
 
-I’m a B.Tech student. I build 3D assets and environments in Blender and develop gameplay in Unreal Engine and Unity.
+I’m a B.Tech student with a background in 3D modeling, game development, and graphic design. Most of my hands-on work is in real-time 3D. I’ve made modular assets in Blender, worked on environments for a team escape game, and built a first-person parkour level in Unreal Engine.
 
-I’m exploring software engineering and AR/VR. I practice data structures and algorithms in C++ on [LeetCode](https://leetcode.com/u/Dp9GnCu92L/) and follow [Striver’s DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet).
+I’m learning to build complete software projects, from designing the interface to working with the data behind it. I’m also exploring where real-time 3D can be useful outside games, especially in immersive experiences and industrial applications.
 
 ## Tech Stack
 
@@ -60,41 +60,61 @@ I’m exploring software engineering and AR/VR. I practice data structures and a
   <img src="assets/blue/tech/vscode.svg" alt="VS Code">
 </p>
 
+<details open>
+<summary><strong>What I work on and why</strong></summary>
+
+- **Blender and 3D asset workflows.** Blender is my main tool. I model and refine assets there, then export them to Unreal Engine, Unity, or the web so I can use them across different projects.
+- **AR/VR and Industry 4.0.** I’m exploring how AR and VR could make digital twins easier to inspect and help people visualize how smart automation works.
+- **Frontend and UI/UX.** I want to bring what I know about graphic design, layout, and visual hierarchy into the interfaces I build. Frontend development lets me turn those designs into interactions people can use.
+- **Backend and data.** I’m learning how to store, retrieve, and update data so my projects can support real use. Working with databases and APIs helps me understand how the rest of an application fits together.
+- **DSA in C++.** I practice on [LeetCode](https://leetcode.com/u/Dp9GnCu92L/) and follow [Striver’s DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet) to prepare for software engineering roles. Breaking problems into steps and thinking through edge cases helps me write and debug code in other projects, too.
+
+</details>
+
 ## Featured Projects
 
-<details open>
-<summary><strong>First-Person Parkour Level</strong> · Unreal Engine</summary>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### First-Person Parkour Level
 
 An Unreal Engine speedrun level. I made and optimized modular assets in Blender, set up the lighting, and built the core gameplay in Blueprints.
 
 [ArtStation showcase](https://www.artstation.com/artwork/y4rgYO) · [Source code](https://github.com/Harsh123dab/SpeedRun_Level)
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-<details>
-<summary><strong>Trapped 2.0</strong> · Unity and C#</summary>
+### Trapped 2.0
 
-A multi-level escape game from the GFG KIIT Game Dev team. I worked on assets and worldbuilding for its puzzle environments.
+A multi-level escape game from the GFG KIIT Game Dev team, built in Unity with C#. I worked on assets and worldbuilding for its puzzle environments.
 
 [Team repository](https://github.com/vivek-0320/Trapped_2.0)
 
-</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<details>
-<summary><strong>Pixel Rogue Survivor</strong> · Unity 6</summary>
+### Pixel Rogue Survivor
+
+A game project built in Unity 6.
 
 [Source code](https://github.com/Harsh123dab/Pixel_Rogue_Survivor)
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-<details>
-<summary><strong>Overkill</strong> · zero_Alloc</summary>
+### Overkill
 
-A team project with ShaderLab code in the public repository.
+A zero_Alloc team project with ShaderLab code in the public repository.
 
 [Team repository](https://github.com/JACKARPANJACK/Overkill)
 
-</details>
+</td>
+</tr>
+</table>
 
 ## GitHub Activity
 
